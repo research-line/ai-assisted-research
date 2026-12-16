@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "For the methods, cite the Zenodo edition. For a form, include its repository path and commit."
+type: dataset
+title: "AI-Assisted Research — Edition catalogue, checksums and blank records"
+authors:
+  - family-names: Geiger
+    given-names: Lukas
+    orcid: "https://orcid.org/0009-0005-7296-1534"
+repository-code: "https://github.com/research-line/ai-assisted-research"
+url: "https://doi.org/10.5281/zenodo.25308262"
+license: CC-BY-4.0
+version: "0.1"
+preferred-citation:
+  type: report
+  title: "AI-Assisted Research — Methods, Procedures and Scientific Transparency"
+  authors:
+    - family-names: Geiger
+      given-names: Lukas
+      orcid: "https://orcid.org/0009-0005-7296-1534"
+  publisher:
+    name: Zenodo
+  year: 2026
+  version: "0.1"
+  doi: "10.5281/zenodo.25308262"
+  url: "https://doi.org/10.5281/zenodo.25308262"
